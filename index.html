@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Soleïeu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <a href="#"><img class="header__logo" src="images/images/logo-soleileu.png" alt="Logo Soleïeu"></a>
+      <nav>
+        <ul class="nav">
+            <li><a class="nav__link nav__link--active" href="#lodgings" aria-current="true">Hébergements</a></li>
+            <li><a class="nav__link" href="#activities">Activités</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="main">
+      <h1 class="main__title">Planifiez vos vacances de rêve au soleil</h1>
+
+      <!-- ========== PRÉSENTATION ========== -->
+      <section class="intro">
+        <div class="intro__shells">
+          <img src="images/images/coquillage-1.png" alt="" class="intro__shell">
+          <img src="images/images/coquillage-2.png" alt="" class="intro__shell">
+          <img src="images/images/coquillage-3.png" alt="" class="intro__shell">
+        </div>
+        <div class="intro__content">
+          <h2 class="intro__title">Soleïeu, votre guide de séjour dans le Sud de la France</h2>
+          <p class="intro__text">Trouvez l'hébergement qui vous correspond à Marseille, Toulon ou Nice. Réservez simplement, découvrez les meilleures activités locales et profitez de bons plans pour vivre pleinement votre séjour dans le Sud.</p>
+        </div>
+      </section>
+
+      <!-- ========== RECHERCHE ET FILTRES ========== -->
+      <section class="search">
+        <div class="search__bar">
+          <div class="city-select">
+            <button class="city-select__button" type="button" id="bouton-ville">
+              <span id="nom-ville">Marseille</span> <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <ul class="city-select__list" id="liste-villes">
+              <li class="city-select__option"><button type="button" data-ville="Marseille">Marseille</button></li>
+              <li class="city-select__option"><button type="button" data-ville="Nice">Nice</button></li>
+              <li class="city-select__option"><button type="button" data-ville="Toulon">Toulon</button></li>
+            </ul>
+          </div>
+          <button class="button" type="button" id="bouton-rechercher">Rechercher</button>
+        </div>
+
+        <div class="filters">
+          <h2 class="filters__label">Filtres</h2>
+          <ul class="filters__list">
+            <li><button class="filter" type="button" data-filtre="economic" aria-pressed="false"><i class="fa-solid fa-money-bill-wave filter__icon"></i>Économique</button></li>
+            <li><button class="filter" type="button" data-filtre="family" aria-pressed="false"><i class="fa-solid fa-child-reaching filter__icon"></i>Familial</button></li>
+            <li><button class="filter" type="button" data-filtre="romantic" aria-pressed="false"><i class="fa-solid fa-heart filter__icon"></i>Romantique</button></li>
+            <li><button class="filter" type="button" data-filtre="gem" aria-pressed="false"><i class="fa-solid fa-fire filter__icon"></i>Nos pépites</button></li>
+          </ul>
+        </div>
+
+        <p class="search__info"><i class="fa-solid fa-circle-info search__info-icon"></i><span id="info-texte">Plus de 500 logements sont disponibles à Marseille</span></p>
+      </section>
+
+      <div class="content">
+        <!-- ========== HÉBERGEMENTS ========== -->
+        <section class="panel panel--lodgings" id="lodgings">
+          <h2 class="panel__title" id="titre-hebergements">Hébergements à Marseille</h2>
+          <ul class="cards cards--lodgings" id="lodgings-list"></ul>
+          <button class="more" type="button" id="more-button">Afficher plus</button>
+        </section>
+
+        <!-- ========== LES PLUS POPULAIRES ========== -->
+        <section class="panel panel--popular">
+          <h2 class="panel__title">Les plus populaires <i class="fa-solid fa-chart-line panel__icon"></i></h2>
+          <ul class="cards cards--popular" id="popular-list"></ul>
+        </section>
+      </div>
+
+      <!-- ========== ACTIVITÉS ========== -->
+      <section class="activities" id="activities">
+        <h2 class="activities__title" id="titre-activites">Activités à Marseille</h2>
+        <div class="carousel">
+          <button class="carousel__arrow carousel__arrow--prev" type="button" id="bouton-precedent"><i class="fa-solid fa-chevron-left"></i></button>
+          <ul class="carousel__list" id="activities-list"></ul>
+          <button class="carousel__arrow carousel__arrow--next" type="button" id="bouton-suivant"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+      <section class="footer__column">
+        <h2 class="footer__title">Assistance</h2>
+        <ul class="footer__list">
+          <li><a class="footer__link" href="#">Centre d'aide</a></li>
+          <li><a class="footer__link" href="#">Aide à l'annulation</a></li>
+          <li><a class="footer__link" href="#">Options de sécurité</a></li>
+          <li><a class="footer__link" href="#">Signaler un problème</a></li>
+        </ul>
+      </section>
+      <section class="footer__column">
+        <h2 class="footer__title">Communauté</h2>
+        <ul class="footer__list">
+          <li><a class="footer__link" href="#">Parrainage de voyageurs</a></li>
+          <li><a class="footer__link" href="#">Logements solidaires</a></li>
+          <li><a class="footer__link" href="#">Diversité et inclusion</a></li>
+          <li><a class="footer__link" href="#">Événements</a></li>
+        </ul>
+      </section>
+      <section class="footer__column">
+        <h2 class="footer__title">Accueil de voyageurs</h2>
+        <ul class="footer__list">
+          <li><a class="footer__link" href="#">Devenir hôte</a></li>
+          <li><a class="footer__link" href="#">Publier une annonce</a></li>
+          <li><a class="footer__link" href="#">Hébergement responsable</a></li>
+          <li><a class="footer__link" href="#">Communauté d'hôtes</a></li>
+        </ul>
+      </section>
+      <section class="footer__column">
+        <h2 class="footer__title">À propos</h2>
+        <ul class="footer__list">
+          <li><a class="footer__link" href="#">Newsroom</a></li>
+          <li><a class="footer__link" href="#">Fonctionnalités</a></li>
+          <li><a class="footer__link" href="#">Carrières</a></li>
+          <li><a class="footer__link" href="#">Investisseurs</a></li>
+        </ul>
+      </section>
+    </footer>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

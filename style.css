@@ -1,0 +1,629 @@
+/* ==========================================
+   1. BASE
+   ========================================== */
+
+/* Mes couleurs : je les écris une fois ici et je les réutilise partout */
+:root {
+  --orange: #c75010;
+  --beige: #fff3e2;
+  --gris: #3d3d3d;
+  --ombre: 0 3px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* La largeur d'un élément inclut son padding et sa bordure */
+* {
+  box-sizing: border-box;
+}
+
+/* Quand on clique sur un lien du menu, la page défile doucement */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px; /* garde de la place pour que l'en-tête ne cache pas le titre */
+}
+
+body {
+  margin: 0;
+  font-family: "Raleway", sans-serif;
+  font-size: 16px;
+  color: var(--gris);
+  background-color: white;
+}
+
+/* On enlève les marges par défaut du navigateur */
+h1,
+h2,
+h3,
+p,
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+/* On enlève les puces des listes */
+ul {
+  list-style: none;
+}
+
+/* Les liens n'ont ni soulignement ni couleur bleue */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Quand on navigue au clavier, l'élément actif a un contour orange */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 2px;
+}
+
+/* Toute la page fait 1440px maximum et reste centrée */
+.page {
+  max-width: 1440px;
+  min-width: 320px;
+  margin: 0 auto;
+  padding: 0 50px;
+}
+
+/* ==========================================
+   2. EN-TÊTE
+   ========================================== */
+.header {
+  position: sticky; /* l'en-tête reste en haut quand on défile */
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  height: 79px;
+  background-color: white;
+}
+
+.header__logo {
+  width: 117px;
+  height: 72px;
+  margin-top: 7px;
+}
+
+.nav {
+  display: flex;
+  gap: 48px;
+}
+
+.nav__link {
+  display: block;
+  padding-top: 14px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 19px;
+  color: black;
+  border-top: 2px solid transparent;
+}
+
+/* Le lien actif est orange avec un trait orange en haut */
+.nav__link--active {
+  color: var(--orange);
+  border-top: 2px solid var(--orange);
+}
+
+/* ==========================================
+   3. CONTENU PRINCIPAL ET PRÉSENTATION
+   ========================================== */
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.main__title {
+  font-size: 22px;
+  font-weight: 700;
+  color: black;
+}
+
+.intro {
+  display: flex;
+  min-height: 118px;
+  overflow: hidden;
+  background-color: white;
+  border: 1px solid #e68e13;
+  border-radius: 18px;
+}
+
+.intro__shells {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  width: 45px;
+}
+
+.intro__shell {
+  width: 18px;
+}
+
+.intro__content {
+  flex: 1;
+  padding: 24px 40px 0 15px;
+  background-color: var(--beige);
+}
+
+.intro__title {
+  margin-bottom: 7px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 22px;
+  color: var(--orange);
+}
+
+.intro__text {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 21px;
+  color: #1f2937;
+}
+
+/* ==========================================
+   4. RECHERCHE ET FILTRES
+   ========================================== */
+.search {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+.search__bar {
+  display: flex;
+  align-items: stretch;
+}
+
+/* --- Menu des villes --- */
+.city-select {
+  position: relative; /* la liste se place par rapport à ce bloc */
+}
+
+.city-select__button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 190px;
+  height: 100%;
+  padding: 10px 20px;
+  font-size: 13px;
+  background-color: white;
+  border: 1px solid #ddd;
+}
+
+/* La liste est cachée au départ */
+.city-select__list {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 5;
+  width: 100%;
+  background-color: white;
+  box-shadow: var(--ombre);
+}
+
+/* Le JavaScript ajoute la classe "ouvert" pour l'afficher */
+.city-select__list.ouvert {
+  display: block;
+}
+
+/* Chaque ville est un bouton qui remplit toute la ligne */
+.city-select__option button {
+  display: block;
+  width: 100%;
+  padding: 10px 15px;
+  font-size: 12px;
+  text-align: left;
+  background: none;
+  border: none;
+}
+
+.city-select__option button:hover {
+  background-color: var(--beige);
+}
+
+/* --- Bouton Rechercher --- */
+.button {
+  padding: 12px 20px;
+  font-size: 13px;
+  font-weight: 700;
+  color: white;
+  background-color: var(--orange);
+  border: none;
+}
+
+.button:hover {
+  opacity: 0.85;
+}
+
+/* --- Filtres --- */
+.filters {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.filters__label {
+  font-size: 13px;
+  font-weight: 700;
+  color: black;
+}
+
+.filters__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.filter {
+  padding: 10px 20px;
+  font-size: 13px;
+  color: black;
+  background-color: white;
+  border: 1px solid #eee;
+  border-radius: 30px;
+}
+
+.filter:hover {
+  background-color: var(--beige);
+}
+
+.filter--active {
+  background-color: var(--beige);
+}
+
+.filter__icon {
+  margin-right: 8px;
+  color: var(--orange);
+}
+
+.search__info {
+  font-size: 12px;
+}
+
+.search__info-icon {
+  margin-right: 8px;
+}
+
+/* ==========================================
+   5. HÉBERGEMENTS ET PLUS POPULAIRES
+   ========================================== */
+.content {
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+}
+
+.panel {
+  padding: 30px;
+  background-color: var(--beige);
+  border-radius: 15px;
+}
+
+.panel--lodgings {
+  flex: 1; /* prend toute la place qui reste */
+}
+
+.panel--popular {
+  width: 360px;
+}
+
+.panel__title {
+  margin-bottom: 20px;
+  font-size: 16px;
+  font-weight: 500;
+  color: black;
+}
+
+.panel__icon {
+  float: right;
+  color: var(--orange);
+}
+
+/* Les hébergements : une grille de 3 colonnes */
+.cards--lodgings {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Les plus populaires : une liste verticale */
+.cards--popular {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.more {
+  margin-top: 20px;
+  padding: 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: black;
+  background: none;
+  border: none;
+}
+
+/* ==========================================
+   6. CARTES D'HÉBERGEMENT
+   ========================================== */
+.card {
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: var(--ombre);
+}
+
+.card__image {
+  width: 100%;
+  height: 130px;
+  object-fit: cover; /* l'image remplit la zone sans être déformée */
+}
+
+.card__body {
+  padding: 10px;
+}
+
+.card__title {
+  margin-bottom: 19px;
+  font-size: 16px;
+  font-weight: 700;
+  color: black;
+}
+
+.card__price {
+  margin-bottom: 16px;
+  font-size: 14px;
+  font-weight: 400;
+  color: black;
+}
+
+/* Étoile orange */
+.card__star {
+  font-size: 10px;
+  color: var(--orange);
+}
+
+/* Étoile vide : grise */
+.card__star--empty {
+  color: #ccc;
+}
+
+/* Carte horizontale : image à gauche, texte à droite */
+.card--horizontal {
+  display: flex;
+}
+
+.card--horizontal .card__image {
+  width: 35%;
+  height: auto;
+}
+
+.card--horizontal .card__body {
+  flex: 1;
+}
+
+/* ==========================================
+   7. ACTIVITÉS (carrousel)
+   ========================================== */
+.activities__title {
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: 400;
+  color: black;
+}
+
+.carousel {
+  position: relative; /* les flèches se placent par rapport à ce bloc */
+}
+
+/* Les cartes sont alignées sur une ligne.
+   overflow: hidden cache celles qui dépassent :
+   on les voit en cliquant sur les flèches. */
+.carousel__list {
+  display: flex;
+  gap: 30px;
+  padding: 5px;
+  overflow: hidden;
+  scroll-behavior: smooth;
+}
+
+/* 4 cartes visibles : 4 cartes + 3 espaces de 30px = 100% */
+.carousel__item {
+  flex: 0 0 calc(25% - 22.5px);
+}
+
+.carousel__arrow {
+  position: absolute;
+  top: 190px; /* au milieu de la photo */
+  transform: translateY(-50%);
+  z-index: 2;
+  width: 44px;
+  height: 44px;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  box-shadow: var(--ombre);
+}
+
+.carousel__arrow--prev {
+  left: -22px;
+}
+
+.carousel__arrow--next {
+  right: -22px;
+}
+
+.activity {
+  display: block;
+  overflow: hidden;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: var(--ombre);
+}
+
+.activity__image {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+}
+
+.activity__title {
+  padding: 15px;
+  font-size: 12px;
+  font-weight: 700;
+  color: black;
+}
+
+/* ==========================================
+   8. PIED DE PAGE
+   ========================================== */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px;
+  background-color: var(--beige);
+}
+
+.footer__title {
+  margin-bottom: 15px;
+  font-size: 18px;
+  font-weight: 700;
+  color: black;
+}
+
+.footer__list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer__link {
+  font-size: 16px;
+}
+
+/* ==========================================
+   9. POP-UP
+   ========================================== */
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 20;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.popup__box {
+  padding: 30px 40px;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  background-color: white;
+  border-radius: 10px;
+}
+
+/* ==========================================
+   10. TABLETTE (écran de 1024px ou moins)
+   ========================================== */
+@media (max-width: 1024px) {
+  .page {
+    padding: 0 30px;
+  }
+
+  /* Les plus populaires passent sous les hébergements */
+  .content {
+    flex-direction: column;
+  }
+
+  .content .panel {
+    width: 100%;
+  }
+
+  .cards--lodgings {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* 3 cartes visibles : 3 cartes + 2 espaces de 30px = 100% */
+  .carousel__item {
+    flex-basis: calc(33.33% - 20px);
+  }
+
+  .footer {
+    flex-wrap: wrap;
+  }
+}
+
+/* ==========================================
+   11. MOBILE (écran de 767px ou moins)
+   ========================================== */
+@media (max-width: 767px) {
+  .page {
+    padding: 0 15px;
+  }
+
+  .header {
+    height: 70px;
+  }
+
+  .header__logo {
+    height: 30px;
+    margin-top: 20px;
+  }
+
+  .nav {
+    gap: 15px;
+  }
+
+  .search__bar {
+    flex-wrap: wrap;
+  }
+
+  .city-select {
+    flex: 1;
+  }
+
+  .city-select__button {
+    width: 100%;
+  }
+
+  .filters {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cards--lodgings {
+    grid-template-columns: 1fr; /* une seule colonne */
+  }
+
+  .carousel__item {
+    flex-basis: 80%;
+  }
+
+  .footer {
+    flex-direction: column;
+  }
+}

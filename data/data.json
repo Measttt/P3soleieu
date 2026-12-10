@@ -1,0 +1,377 @@
+{
+    "cities": [
+        {
+            "name": "Marseille",
+            "lodgings": [
+                {
+                    "name": "Villa Roucas Blanc",
+                    "price": 52,
+                    "rating": 4,
+                    "image": "images/hebergements/marseille/villa-roucas-blanc.jpg",
+                    "categories": ["family"],
+                    "popular": false
+                },
+                {
+                    "name": "Appartement de la Joliette",
+                    "price": 96,
+                    "rating": 4,
+                    "image": "images/hebergements/marseille/appartement-de-la-joliette.jpg",
+                    "categories": ["romantic"],
+                    "popular": false
+                },
+                {
+                    "name": "Studio Cours Julien",
+                    "price": 76,
+                    "rating": 4,
+                    "image": "images/hebergements/marseille/studio-cours-julien.jpg",
+                    "categories": ["romantic", "gem"],
+                    "popular": false
+                },
+                {
+                    "name": "Studio Plage du Prado",
+                    "price": 46,
+                    "rating": 4,
+                    "image": "images/hebergements/marseille/studio-plage-du-prado.jpg",
+                    "categories": ["economic", "family"],
+                    "popular": false
+                },
+                {
+                    "name": "Auberge du Vallon des Auffes",
+                    "price": 25,
+                    "rating": 4,
+                    "image": "images/hebergements/marseille/auberge-du-vallon-des-auffes.jpg",
+                    "categories": ["economic", "gem"],
+                    "popular": false
+                },
+                {
+                    "name": "Loft des Docks de la Joliette",
+                    "price": 23,
+                    "rating": 4,
+                    "image": "images/hebergements/marseille/loft-des-docks-de-la-joliette.jpg",
+                    "categories": ["economic"],
+                    "popular": false
+                },
+                {
+                    "name": "Appartement Le Panier Authentique",
+                    "price": 67,
+                    "rating": 4,
+                    "image": "images/hebergements/marseille/appartement-le-panier-authentique.jpg",
+                    "categories": ["gem"],
+                    "popular": false
+                },
+                {
+                    "name": "Villa des Calanques",
+                    "price": 110,
+                    "rating": 5,
+                    "image": "images/hebergements/marseille/villa-des-calanques.jpg",
+                    "categories": ["family", "romantic"],
+                    "popular": false
+                },
+                {
+                    "name": "Maison de charme d'Endoume",
+                    "price": 89,
+                    "rating": 4,
+                    "image": "images/hebergements/marseille/maison-de-charme-d-endoume.jpg",
+                    "categories": ["romantic", "gem"],
+                    "popular": false
+                },
+                {
+                    "name": "Loft de la Corniche",
+                    "price": 102,
+                    "rating": 4,
+                    "image": "images/hebergements/marseille/loft-de-la-corniche.jpg",
+                    "categories": ["romantic"],
+                    "popular": false
+                },
+                {
+                    "name": "Appartement Notre-Dame de la Garde",
+                    "price": 25,
+                    "rating": 4,
+                    "image": "images/hebergements/marseille/appartement-notre-dame-de-la-garde.jpg",
+                    "categories": ["economic", "family"],
+                    "popular": true
+                },
+                {
+                    "name": "Hôtel du Vieux-Port",
+                    "price": 84,
+                    "rating": 4,
+                    "image": "images/hebergements/marseille/hotel-du-vieux-port.jpg",
+                    "categories": ["family"],
+                    "popular": true
+                },
+                {
+                    "name": "Chambre d'hôte du Panier",
+                    "price": 68,
+                    "rating": 4,
+                    "image": "images/hebergements/marseille/chambre-d-hote-du-panier.jpg",
+                    "categories": ["gem"],
+                    "popular": true
+                }
+            ],
+            "activities": [
+                {
+                    "name": "Vallon des Auffes",
+                    "image": "images/activites/marseille/vallon-des-auffes.jpg"
+                },
+                {
+                    "name": "Fort Saint-Jean",
+                    "image": "images/activites/marseille/fort-saint-jean.jpg"
+                },
+                {
+                    "name": "Le Panier",
+                    "image": "images/activites/marseille/le-panier.webp"
+                },
+                {
+                    "name": "Mucem",
+                    "image": "images/activites/marseille/mucem.webp"
+                },
+                {
+                    "name": "Les Calanques",
+                    "image": "images/activites/marseille/calanques.jpg"
+                },
+                {
+                    "name": "L'Estaque",
+                    "image": "images/activites/marseille/estaque.jpg"
+                }
+            ]
+        },
+        {
+            "name": "Nice",
+            "lodgings": [
+                {
+                    "name": "Appartement du Vieux Nice",
+                    "price": 72,
+                    "rating": 4,
+                    "image": "images/hebergements/nice/appartement-du-vieux-nice.jpg",
+                    "categories": ["romantic"],
+                    "popular": false
+                },
+                {
+                    "name": "Appartement Baie des Anges",
+                    "price": 88,
+                    "rating": 4,
+                    "image": "images/hebergements/nice/appartement-baie-des-anges.jpg",
+                    "categories": ["romantic", "family"],
+                    "popular": false
+                },
+                {
+                    "name": "Appartement Carré d'Or",
+                    "price": 105,
+                    "rating": 5,
+                    "image": "images/hebergements/nice/appartement-carre-d-or.jpg",
+                    "categories": ["romantic"],
+                    "popular": false
+                },
+                {
+                    "name": "Auberge du Vieux Nice",
+                    "price": 28,
+                    "rating": 3,
+                    "image": "images/hebergements/nice/auberge-du-vieux-nice.jpg",
+                    "categories": ["economic"],
+                    "popular": false
+                },
+                {
+                    "name": "Chambre d'hôte Colline du Château",
+                    "price": 64,
+                    "rating": 4,
+                    "image": "images/hebergements/nice/chambre-d-hote-colline-du-chateau.jpg",
+                    "categories": ["family"],
+                    "popular": false
+                },
+                {
+                    "name": "Loft du Port de Nice",
+                    "price": 92,
+                    "rating": 4,
+                    "image": "images/hebergements/nice/loft-du-port-de-nice.jpg",
+                    "categories": ["romantic"],
+                    "popular": false
+                },
+                {
+                    "name": "Studio Place Garibaldi",
+                    "price": 39,
+                    "rating": 3,
+                    "image": "images/hebergements/nice/studio-place-garibaldi.jpg",
+                    "categories": ["economic"],
+                    "popular": false
+                },
+                {
+                    "name": "Villa Cimiez",
+                    "price": 115,
+                    "rating": 5,
+                    "image": "images/hebergements/nice/villa-cimiez.jpg",
+                    "categories": ["family"],
+                    "popular": false
+                },
+                {
+                    "name": "Hôtel Promenade des Anglais",
+                    "price": 95,
+                    "rating": 5,
+                    "image": "images/hebergements/nice/hotel-promenade-des-anglais.jpg",
+                    "categories": ["romantic"],
+                    "popular": true
+                },
+                {
+                    "name": "Villa Mont Boron",
+                    "price": 120,
+                    "rating": 5,
+                    "image": "images/hebergements/nice/villa-mont-boron.jpg",
+                    "categories": ["family"],
+                    "popular": true
+                },
+                {
+                    "name": "Studio Cours Saleya",
+                    "price": 61,
+                    "rating": 4,
+                    "image": "images/hebergements/nice/studio-cours-saleya.jpg",
+                    "categories": ["economic"],
+                    "popular": true
+                }
+            ],
+            "activities": [
+                {
+                    "name": "Promenade des Anglais",
+                    "image": "images/activites/nice/promenade-des-anglais.jpg"
+                },
+                {
+                    "name": "Colline du Château",
+                    "image": "images/activites/nice/colline-du-chateau.jpg"
+                },
+                {
+                    "name": "Cours Saleya",
+                    "image": "images/activites/nice/cours-saleya.jpg"
+                },
+                {
+                    "name": "Musée Matisse",
+                    "image": "images/activites/nice/musee-matisse.jpg"
+                },
+                {
+                    "name": "Promenade du Paillon",
+                    "image": "images/activites/nice/promenade-du-paillon.jpg"
+                },
+                {
+                    "name": "Cathédrale Saint-Nicolas",
+                    "image": "images/activites/nice/saint-nicholas.jpg"
+                }
+            ]
+        },
+        {
+            "name": "Toulon",
+            "lodgings": [
+                {
+                    "name": "Appartement Place de la Liberté",
+                    "price": 49,
+                    "rating": 4,
+                    "image": "images/hebergements/toulon/appartement-place-de-la-liberte.jpg",
+                    "categories": ["economic", "family"],
+                    "popular": false
+                },
+                {
+                    "name": "Appartement vue Mont Faron",
+                    "price": 57,
+                    "rating": 4,
+                    "image": "images/hebergements/toulon/appartement-vue-mont-faron.jpg",
+                    "categories": ["family"],
+                    "popular": false
+                },
+                {
+                    "name": "Appartement Faron Panoramique",
+                    "price": 74,
+                    "rating": 4,
+                    "image": "images/hebergements/toulon/appartement-faron-panoramique.jpg",
+                    "categories": ["family", "gem"],
+                    "popular": false
+                },
+                {
+                    "name": "Auberge de la Vieille Ville",
+                    "price": 22,
+                    "rating": 3,
+                    "image": "images/hebergements/toulon/auberge-de-la-vieille-ville.jpg",
+                    "categories": ["economic"],
+                    "popular": false
+                },
+                {
+                    "name": "Loft du Quai Cronstadt",
+                    "price": 81,
+                    "rating": 4,
+                    "image": "images/hebergements/toulon/loft-du-quai-cronstadt.jpg",
+                    "categories": ["gem"],
+                    "popular": false
+                },
+                {
+                    "name": "Maison de charme du Cap Brun",
+                    "price": 93,
+                    "rating": 5,
+                    "image": "images/hebergements/toulon/maison-de-charme-du-cap-brun.jpg",
+                    "categories": ["family", "gem"],
+                    "popular": false
+                },
+                {
+                    "name": "Studio du Port Marchand",
+                    "price": 35,
+                    "rating": 3,
+                    "image": "images/hebergements/toulon/studio-du-port-marchand.jpg",
+                    "categories": ["economic"],
+                    "popular": false
+                },
+                {
+                    "name": "Studio proche Arsenal",
+                    "price": 31,
+                    "rating": 3,
+                    "image": "images/hebergements/toulon/studio-proche-arsenal.jpg",
+                    "categories": ["economic"],
+                    "popular": false
+                },
+                {
+                    "name": "Villa des Plages du Mourillon",
+                    "price": 98,
+                    "rating": 5,
+                    "image": "images/hebergements/toulon/villa-des-plages-du-mourillon.jpg",
+                    "categories": ["family"],
+                    "popular": true
+                },
+                {
+                    "name": "Chambre d'hôte du Mourillon",
+                    "price": 54,
+                    "rating": 4,
+                    "image": "images/hebergements/toulon/chambre-d-hote-du-mourillon.jpg",
+                    "categories": ["gem"],
+                    "popular": true
+                },
+                {
+                    "name": "Hôtel du Théâtre",
+                    "price": 58,
+                    "rating": 3,
+                    "image": "images/hebergements/toulon/hotel-du-theatre.jpg",
+                    "categories": ["economic"],
+                    "popular": true
+                }
+            ],
+            "activities": [
+                {
+                    "name": "Mont Faron",
+                    "image": "images/activites/toulon/mont-faron.jpg"
+                },
+                {
+                    "name": "Plages du Mourillon",
+                    "image": "images/activites/toulon/plages-du-mourillon.jpg"
+                },
+                {
+                    "name": "La Petite Rade",
+                    "image": "images/activites/toulon/petite-rade.jpg"
+                },
+                {
+                    "name": "Marché Lafayette",
+                    "image": "images/activites/toulon/marche-lafayette.jpg"
+                },
+                {
+                    "name": "Musée de la Marine",
+                    "image": "images/activites/toulon/musee-de-la-marine.jpg"
+                },
+                {
+                    "name": "Place de la Liberté",
+                    "image": "images/activites/toulon/place-de-la-liberte.jpg"
+                }
+            ]
+        }
+    ]
+}
