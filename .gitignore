@@ -1,0 +1,11 @@
+# Dépendances
+node_modules/
+
+# Fichiers temporaires
+*.log
+*.tmp
+.DS_Store
+
+# Environnement
+.env
+.env.*
